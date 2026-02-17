@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nipuni Kavindya | AI Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">NK</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cv-btn">⬇ CV</button>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <div class="hero-left">
+
+        <span class="badge">Welcome to my portfolio</span>
+
+        <h1>
+            NIPUNI <br>
+            KAVINDYA
+        </h1>
+
+        <h3>Full Stack Developer</h3>
+
+        
+
+        <p class="desc">
+            IT Undergraduate passionate about 
+            building responsive and user-friendly 
+            web applications using modern technologies.
+        </p>
+
+       <a href="#projects">
+  <button class="primary-btn">View Projects</button>
+</a>
+
+            <button class="secondary-btn">Get in Touch</button>
+        </div>
+
+    </div>
+
+
+    <div class="hero-right">
+
+        <div class="circle-bg"></div>
+
+        <div class="image-card">
+            <img src="{{ url_for('static', filename='profile.png') }}" alt="profile">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About -->
+
+  <section id="about" class="about">
+    <section class="about-advanced">
+    <div class="about-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="about-left">
+
+      <div class="info-block">
+        <div class="icon-box"><i class="fas fa-star"></i></div>
+        <div>
+          <h2>Who I Am</h2>
+          <p>
+            I am an undergraduate at the Sri Lanka Institute of Information Technology (SLIIT), specializing in Information Technology. I am a motivated and fast-learning individual with a solid understanding of full stack development tools and technologies. I’m passionate about building responsive and user friendly web applications using modern frameworks and databases. I am currently seeking an internship opportunity in a growth-oriented company where I can contribute effectively while enhancing my frontend, backend, or full stack development skills.
+          </p>
+        </div>
+      </div>
+
+      <div class="info-block">
+        <div class="icon-box"><i class="fas fa-graduation-cap"></i></div>
+        <div>
+          <h2>Education</h2>
+          <p class="highlight">
+            <B>BSc (Hons) in Information Technology</B>
+          </p>
+          <p>Sri Lanka Institute of Information Technology (SLIIT)</p>
+          <p class="year">2023 - 2027</p><br/>
+          <p class="highlight">
+            <b>ESOFT Metro Campus</b>
+          </p>
+          <p>Diploma in IT - ESOFT Metro Campus, Kurunegala Diploma in(SLIIT)</p>
+          <p>Diploma in English - ESOFT Metro Campus, Kurunegala</p>
+          <p class="year">2023 - 2027</p>
+        </div>
+      </div>
+
+      <div class="info-block">
+        <div class="icon-box"><i class="fas fa-bullseye"></i></div>
+        <div>
+          <h2>Job Experience</h2>
+          <p>
+            Banking Training, People Bank</p>
+            <p>Polonnaruwa, Sri Lanka</p>
+
+          
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT CARDS -->
+    <div class="about-right">
+
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <h1>5+</h1>
+          <p>Projects Completed</p>
+        </div>
+
+        <div class="stat-card">
+          <h1>10+</h1>
+          <p>Technologies</p>
+        </div>
+
+        <div class="stat-card">
+          <h1>3+</h1>
+          <p>Years Learning</p>
+        </div>
+
+        <div class="stat-card">
+          <h1>100%</h1>
+          <p>Dedication</p>
+        </div>
+
+      </div>
+
+      <div class="quote-box">
+        “Great web development is not just about writing code; it’s about creating seamless experiences that users trust and enjoy”.
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+  <!-- SKILLS SECTION -->
+<section id="skills" class="skills-section">
+  <div class="container">
+
+    <h1 class="main-title">My <span>Skills</span></h1>
+    <p class="subtitle">
+      A comprehensive toolkit combining technical expertise with essential soft skills
+    </p>
+
+    <h2 class="tech-heading">Technologies & <span>Tools</span></h2>
+
+    <!-- SLIDER -->
+    <div class="slider-wrapper">
+
+      <!-- LEFT BUTTON -->
+      <button class="nav-btn left">&#10094;</button>
+
+      <div class="slider">
+        <div class="slide-track">
+
+          <div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"></div>
+
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"></div>
+<div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"></div>
+
+        </div>
+      </div>
+
+      <!-- RIGHT BUTTON -->
+      <button class="nav-btn right">&#10095;</button>
+
+    </div>
+
+    <!-- DOTS -->
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+    <!-- SKILL CARDS -->
+<div class="cards">
+
+  <div class="card">
+    <h3 class="icon-programming">Programming</h3><br/>
+    <ul class="framework-list">
+      <li>Java</li>
+      <li>Python</li>
+      <li>JavaScript</li>
+      <li>SQL</li>
+      <li>HTML</li>
+      <li>CSS</li>
+    </ul>
+  </div>
+
+  <div class="card highlight">
+    <h3 class="icon-frameworks">Frameworks & Libraries</h3><br/>
+    <ul class="framework-list">
+      <li>Spring Boot</li>
+      <li>React</li>
+      <li>Bootstrap</li>
+      <li>Tailwind CSS</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 class="icon-testing">Database</h3><br/>
+    <ul class="framework-list">
+      <li>MongoDB</li>
+      <li>MySQL</li>
+      
+      
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 class="icon-tools">Tools & Platforms</h3><br/>
+    <ul class="framework-list">
+      <li>VS Code</li>
+      <li>Eclipse</li>
+      <li>Figma</li>
+      <li>Git & GitHub</li>
+      <li>Postman</li>
+      <li>IntelliJ IDEA</li>
+    </ul>
+  </div>
+
+</div>
+
+    </div>
+    
+
+  </div>
+</section>
+
+<!-- SOFT SKILLS -->
+<section id="soft" class="soft-skills">
+  <h2>Soft <span>Skills</span></h2>
+
+  <div class="soft-grid">
+
+    <div class="soft-skill">
+      <div class="skill-label">
+        <div class="left">
+          <i class="fas fa-brain"></i>
+          Problem Solving
+        </div>
+        <span>95%</span>
+      </div>
+      <div class="bar"><div style="width:95%"></div></div>
+    </div>
+
+    <div class="soft-skill">
+      <div class="skill-label">
+        <div class="left">
+          <i class="fas fa-chart-line"></i>
+          Analytical Thinking
+        </div>
+        <span>90%</span>
+      </div>
+      <div class="bar"><div style="width:90%"></div></div>
+    </div>
+
+    <div class="soft-skill">
+      <div class="skill-label">
+        <div class="left">
+          <i class="fas fa-users"></i>
+          Team Collaboration
+        </div>
+        <span>88%</span>
+      </div>
+      <div class="bar"><div style="width:88%"></div></div>
+    </div>
+
+    <div class="soft-skill">
+      <div class="skill-label">
+        <div class="left">
+          <i class="fas fa-magnifying-glass"></i>
+          Attention to Detail
+        </div>
+        <span>92%</span>
+      </div>
+      <div class="bar"><div style="width:92%"></div></div>
+    </div>
+
+    <div class="soft-skill">
+      <div class="skill-label">
+        <div class="left">
+          <i class="fas fa-comments"></i>
+          Communication
+        </div>
+        <span>85%</span>
+      </div>
+      <div class="bar"><div style="width:85%"></div></div>
+    </div>
+
+    <div class="soft-skill">
+      <div class="skill-label">
+        <div class="left">
+          <i class="fas fa-clock"></i>
+          Time Management
+        </div>
+        <span>90%</span>
+      </div>
+      <div class="bar"><div style="width:90%"></div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECT SECTION -->
+<section id="projects" class="projects">
+  <p class="subtitle">Recent Works</p>
+  <h1 class="title">Projects</h1>
+
+  <div class="timeline">
+
+    <!-- Project 1 LEFT -->
+    <div class="timeline-item left">
+      <div class="project-card">
+        <h2>Landslide-Blog Project Web App</h2>
+        <p>A blog-based web application focused on landslide awareness and prevention.</p>
+
+        <div class="tags">
+          <span>Next.js</span>
+          <span>MongoDB</span>
+        </div>
+
+        <a href="https://github.com/Nipuni335/landslide-project"
+           target="_blank" rel="noopener"
+           class="details">View Details ↗</a>
+      </div>
+    </div>
+
+    <!-- Project 2 RIGHT -->
+    <div class="timeline-item right">
+      <div class="project-card">
+        <h2>PlumbX – Distribution & Inventory System</h2>
+        <p>Online system to manage orders, deliveries, and stock tracking.</p>
+
+        <div class="tags">
+          <span>Next.js</span>
+          <span>MongoDB</span>
+        </div>
+
+        <a href="https://github.com/CrazeSliit/plumb-x"
+           target="_blank" rel="noopener"
+           class="details">View Details ↗</a>
+      </div>
+    </div>
+
+    <!-- Project 3 LEFT -->
+    <div class="timeline-item left">
+      <div class="project-card">
+        <h2>Financial Tracker App (Android)</h2>
+        <p>Mobile app to track income, expenses, and budgeting insights.</p>
+
+        <div class="tags">
+          <span>Kotlin</span>
+          <span>Android Studio</span>
+        </div>
+
+        <a href="https://github.com/Nipuni335/Financial-Tracker"
+           class="details">View Details ↗</a>
+      </div>
+    </div>
+
+    <!-- Project 4 RIGHT -->
+    <div class="timeline-item right">
+      <div class="project-card">
+        <h2>Book Store Web Application</h2>
+        <p>MERN stack platform for browsing, purchasing, and managing books.</p>
+
+        <div class="tags">
+          <span>MongoDB</span>
+          <span>Express</span>
+          <span>React</span>
+          <span>Node.js</span>
+        </div>
+
+        <a href="https://github.com/Nipuni335/Book-Store"
+           target="_blank" rel="noopener"
+           class="details">View Details ↗</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- CHAT SECTION -->
+<section class="chat-section">
+
+  <h2>Ask My AI Assistant 🤖</h2>
+
+  <div class="chat-container">
+
+    <!-- LEFT SIDE – CONTACT INFO -->
+    <div class="chat-contact">
+
+      <h3>Contact Information</h3>
+      <p>Feel free to reach out for web development collaborations, internship opportunities, or discussions about frontend, backend, and full-stack projects.</p>
+
+      <div class="contact-box">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <strong>Email</strong>
+          <span><a href="mailto:kavindya.20010511@gmail.com">kavindya.20010511@gmail.com</a></span>
+        </div>
+      </div>
+
+      <div class="contact-box">
+    <i class="fas fa-phone"></i>
+    <div>
+        <strong>Phone</strong>
+        <span>+94 70 3234 572</span>
+    </div>
+</div>
+
+
+      <div class="contact-box">
+        <i class="fab fa-linkedin"></i>
+        <div>
+          <strong>LinkedIn</strong>
+          <span><a href="https://www.linkedin.com/in/nipuni-kavindya-06334938a/" target="_blank">Nipuni Kavindya</a></span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE – CHAT BOX -->
+    <div class="chat-main">
+
+      <div id="chatbox"></div>
+
+      <div class="chat-input-area">
+        <input type="text" id="userInput" placeholder="Ask about my skills, projects...">
+        <button onclick="sendMessage()">Send</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+
+
+  <div class="footer-bottom">
+    <p>Made with <span class="heart">❤</span> by Nipuni Kavindya</p>
+            <p class="copyright">© 2026 All rights reserved.</p>
+    <br/>
+  </div>
+
+</footer>
+
+
+</body>
+</html>
